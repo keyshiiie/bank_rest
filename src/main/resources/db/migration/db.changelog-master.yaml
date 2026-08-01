@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: db/migration/01-create-tables.yaml
+  - include:
+      file: db/migration/02-insert-data.yaml
