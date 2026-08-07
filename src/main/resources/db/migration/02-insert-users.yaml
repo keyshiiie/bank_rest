@@ -11,7 +11,7 @@ databaseChangeLog:
                   value: "admin"
               - column:
                   name: password
-                  value: "$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iKTVKIUi"  # admin
+                  value: "$2a$10$hOL4AmrDtTBb/lerFe3P5uKRj8sDuh13sNmhWg/AFtmPKqjNBYwgi"
               - column:
                   name: role
                   value: "ADMIN"
@@ -23,7 +23,7 @@ databaseChangeLog:
                   value: "user"
               - column:
                   name: password
-                  value: "$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lBOsl7iKTVKIUi"  # user
+                  value: "$2a$10$SrVnPRP.nkl0KZwtrQ5ev.delxmOtK9j94uBHDyN9/H4OY.zV3LYK"
               - column:
                   name: role
                   value: "USER"

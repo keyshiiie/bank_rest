@@ -31,6 +31,20 @@ jwt:
 encryption:
   key: 0123456789ABCDEF0123456789ABCDEF
 
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+    tagsSorter: alpha
+    tryItOutEnabled: true
+    filter: true
+    oauth:
+      use-pkce-with-authorization-code-grant: true
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  show-actuator: true
+
 logging:
   level:
     com.example.bankcards: DEBUG

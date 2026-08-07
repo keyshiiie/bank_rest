@@ -2,4 +2,6 @@ databaseChangeLog:
   - include:
       file: db/migration/01-create-tables.yaml
   - include:
-      file: db/migration/02-insert-data.yaml
+      file: db/migration/02-insert-users.yaml
+  - include:
+      file: db/migration/03-add-blocked-to-users.yaml

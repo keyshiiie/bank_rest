@@ -26,15 +26,19 @@ public class User {
     @OneToMany(mappedBy = "owner", cascade = CascadeType.ALL, orphanRemoval = true)
     private  List<Card> cards = new ArrayList<>();
 
+    @Column(name = "is_blocked", nullable = false)
+    private boolean blocked = false;
+
     public User(){
     }
 
     public User(String username,
                 String password,
-                Role role){
+                Role role) {
         this.username = username;
         this.password = password;
         this.role = role;
+        this.blocked = false;
     }
 
     public Long getId() {
@@ -85,5 +89,13 @@ public class User {
     public void removeCard(Card card) {
         cards.remove(card);
         card.setOwner(null);
+    }
+
+    public boolean isBlocked() {
+        return blocked;
+    }
+
+    public void setBlocked(boolean blocked) {
+        this.blocked = blocked;
     }
 }
