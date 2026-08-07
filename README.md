@@ -16,23 +16,6 @@ Backend-приложение для управления банковскими 
 
 ---
 
-## Стек технологий
-
-| Технология | Версия |
-|-----------|--------|
-| Java | 17+ |
-| Spring Boot | 3.3.4 |
-| Spring Security | 6.x |
-| Spring Data JPA | 3.x |
-| PostgreSQL | 17 |
-| Liquibase | 4.x |
-| Docker | latest |
-| JWT | jjwt 0.12.6 |
-| Swagger (OpenAPI) | springdoc-openapi 2.6.0 |
-| Maven | 3.x |
-
----
-
 ## Требования для запуска
 
 Перед запуском убедись, что у тебя установлено:
